@@ -5,9 +5,6 @@ const nextConfig = {
   images: {
     domains: ['localhost', 'contentlens.vercel.app'],
   },
-  experimental: {
-    serverActions: true,
-  },
   webpack: (config, { isServer }) => {
     if (!isServer) {
       config.resolve.fallback = {
